@@ -1,5 +1,5 @@
 context:
-  version: "0.5.19"
+  version: "0.5.20"
 
 package:
   name: litestream
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/benbjohnson/litestream/archive/v${{ version }}.tar.gz
-  sha256: 89b4ce7ebff66c18715a14c12e06ef3e9c8ad48f1d7f31d1310cd2a0af41fa0a
+  sha256: a9e94dfe817a82e58a601eb22b5dbc55174ef1653d1b35c4f4ded0e72d28a602
 
 build:
   number: 0
